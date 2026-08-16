@@ -1,0 +1,41 @@
+h1{
+    color: goldenrod;
+    font-size: xx-large;
+}
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    background-color: darkgreen;
+    color: antiquewhite;
+    font-size: large;
+    font-weight: bold;
+}
+#message-el{
+    font-style: italic;
+    font-size:large;
+    font-weight: bold;
+}
+#sbtn{
+    width: 150px;
+    background-color: goldenrod;
+    color: #016f32;
+    height: 55px;
+    border: 2px solid #016f32;
+    border-radius: 8px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: large;
+    font-weight: bold;
+}
+#nbtn{
+     width: 150px;
+    background-color: goldenrod;
+    color: #016f32;
+    height: 55px;
+    border: 2px solid #016f32;
+    border-radius: 8px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: large;
+    font-weight: bold;
+    display:block;
+    margin: 5px auto;
+}

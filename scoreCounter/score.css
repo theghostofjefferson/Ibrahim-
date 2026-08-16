@@ -1,0 +1,60 @@
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+#footer{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+#savebtn{
+    text-align: center;
+}
+body{
+    background: linear-gradient(to right,#A50044,#004D98);
+
+}
+#s1p1{
+    background-color: #222222;
+    color: blanchedalmond;
+    font-size: large;
+    font-weight: 400;
+    border: 1.5px solid beige;
+    margin: 10px 5px;
+    border-radius: 3px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-shadow: 1px 2px 2px black;
+}
+#s1-count{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 20px 20px;
+    background-color: #222222;
+    padding:20px 30px;
+    border: 2px solid #222222;
+    border-radius: 5px;
+    font-style: italic;
+    font-size: xx-large;
+    color: crimson;
+    text-shadow: 2px 2px 3px crimson;
+}
+#title{
+    text-align: center;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color:blanchedalmond ;
+    text-shadow: 1px 2px 2px black;
+}
+#s2-count{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    margin: 20px 20px;
+    background-color: #222222;
+    padding:20px 30px;
+    border: 2px solid #222222;
+    border-radius: 5px;
+    font-style: italic;
+    font-size: xx-large;
+    color: crimson;
+    text-shadow: 2px 2px 3px crimson;
+}
