@@ -1,0 +1,68 @@
+body{
+    background-color: darkolivegreen;
+    text-shadow: 2px 2px 2px black;   
+}
+#head{
+    display: block;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: large;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+#title{
+    color: antiquewhite;
+    margin-bottom: -22px;
+}
+#t-color{
+    color: burlywood;
+    margin-bottom: -6px;
+}
+#para{
+    color: cornsilk;
+}
+#btn{
+    margin-top: 20px;
+    margin-left: 20px;
+    width: 150px;
+    height: 55px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: large;
+    text-shadow: 3px 2px 5px burlywood;   
+    background-color: antiquewhite;
+    color:darkolivegreen;
+    border: 2px solid darkolivegreen;
+    border-radius: 5px;
+}
+#passwords{
+    display:flex;
+    justify-content: start;
+    gap: 20px;
+    border-top: 3px solid antiquewhite;
+    margin-top: 15px;
+    margin-right: 1180px;
+}
+#password-el1{
+    color: darkolivegreen;
+    text-shadow: 3px 2px 5px burlywood;   
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: burlywood;
+    margin-left: 20px;
+    padding: 20px 10px;
+    border: 2px solid darkolivegreen;
+    border-radius: 5px;
+    font-style: italic;
+    font-weight: bold;
+}
+#password-el2{
+    color: darkolivegreen;
+    text-shadow: 3px 2px 5px burlywood;   
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: burlywood;
+    margin-left: 20px;
+    padding: 20px 10px;
+    border: 2px solid darkolivegreen;
+    border-radius: 5px;
+    font-style: italic;
+    font-weight: bold;
+}
