@@ -2,6 +2,7 @@ body{
     margin: 0;
     padding: 10px;
     font-family: 'Times New Roman', Times, serif;
+    background-color: antiquewhite;
 }
 input{
     width: 100%;
@@ -10,6 +11,7 @@ input{
     box-sizing: border-box;
     height: 35px;
     border: 2px solid darkolivegreen;
+    background-color: antiquewhite;
 }
 button{
     margin-top: 4px;
@@ -22,4 +24,21 @@ button{
     font-weight: bold;
     font-size: medium;
     text-shadow: 2px 2px 2px black;
+}
+a{
+    color: antiquewhite;
+    font-weight: bold;
+    border: 2px solid darkolivegreen;
+    padding: 5px;
+    background-color: darkolivegreen;
+    text-shadow: 2px 2px 2px black;
+    border-radius: 4px;
+}
+ul{
+    margin-top: 20px;
+    list-style:none;
+    margin-left: -39px;
+}
+li{
+    margin-bottom: 25px;
 }
