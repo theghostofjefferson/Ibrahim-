@@ -3,6 +3,7 @@ body{
     padding: 10px;
     font-family: 'Times New Roman', Times, serif;
     background-color: antiquewhite;
+    min-width: 400px;
 }
 input{
     width: 100%;
@@ -25,7 +26,14 @@ button{
     font-size: medium;
     text-shadow: 2px 2px 2px black;
 }
-a{
+#delete-btn{
+    color: darkolivegreen;
+    background-color: antiquewhite;
+    text-shadow: 1px 1px 2px darkolivegreen;
+}
+
+
+li a{
     color: antiquewhite;
     font-weight: bold;
     border: 2px solid darkolivegreen;
