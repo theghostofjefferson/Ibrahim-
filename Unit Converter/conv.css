@@ -1,0 +1,103 @@
+#head{
+    border: 1px solid darkslategray;
+    border-radius: 4px;
+    border-bottom: 1px solid black;
+    background-color:darkslategray;
+    text-align: center;
+    color: blanchedalmond;
+    text-shadow: 2px 2px 2px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+}
+#input-el{
+    height: 60px;
+    width: 8ch;
+    padding: 0 15px;
+    margin: 15px;
+    background-color: darkslategray;
+    border: 2px solid blanchedalmond;
+    border-radius: 5px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: x-large;    
+    color: blanchedalmond;
+    text-align: center;
+}
+#btn-el{
+    margin:12px auto 5px auto;
+    padding:10px 20px;
+    text-align: center;
+    background-color: blanchedalmond;
+    border: 2px solid darkslategray;
+    border-radius: 6px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: larger;
+    color: darkslategray;
+    font-weight: bolder;
+    text-shadow: 1px 1px 1px darkslategray;
+}
+#footer{
+    border: 1px solid gainsboro;
+    border-radius: 4px;
+    background-color: gainsboro;
+    padding: 20px;
+    text-align: center;
+}
+#length{
+    background-color:azure;
+    color: darkslategray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:20px 35px;
+    margin: 15px 400px;
+    border: 2px solid darkslategray;
+    border-radius: 8px; 
+}
+#volume{
+    background-color:azure;
+    color: darkslategray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding:20px 35px;
+    margin: 15px 400px;
+    border: 2px solid darkslategray;
+    border-radius: 8px; 
+}
+#mass{
+    background-color:azure;
+    color: darkslategray;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding:20px 35px;
+    margin: 15px 400px;
+    border: 2px solid darkslategray;
+    border-radius: 8px; 
+}
+#length-el{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#mass-el{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#volume-el{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* Removes arrows for Chrome, Safari, Edge, and Opera */
+#input-el::-webkit-outer-spin-button,
+#input-el::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
