@@ -4,98 +4,54 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ibrahim's notebook</title>
-  <meta name="description" content="Notes from learning web development, one small project at a time.">
   <link rel="stylesheet" href="blog.css">
 </head>
 <body>
 
 <header>
   <h1><a href="index.html">Ibrahim's notebook</a></h1>
-  <p>Notes from learning web development. Mostly mistakes.</p>
-  <nav>
-    <a href="#posts">Posts</a>
-    <a href="#projects">Projects</a>
-    <a href="#about">About</a>
-  </nav>
+  <p>Learning web development.</p>
 </header>
 
 <main>
 
-  <section id="posts">
+  <section>
     <h2>Posts</h2>
 
     <article>
       <h3>Learning the http</h3>
-      <p class="date">December 2026</p>
-      <p>
-        I made a server today. It is eleven lines long and it answers every
-        single request with the word "Hellowwww". It doesn't matter if you ask
-        for the homepage or something that doesn't exist, you get the same word.
-      </p>
-      <p>
-        Still, it was the first time the browser talked to something I wrote
-        and not to somebody else's website. I'd been treating the server as
-        magic for months. It turns out to be a function that gets a request and
-        has to say something back.
-      </p>
-      <p>
-        Next I want it to send back an actual HTML file instead of a greeting.
-      </p>
+      <p class="date">Dec 2026</p>
+      <p>Made my first server. It says "Hellowwww" to everything. Next: send a real page.</p>
     </article>
 
     <article>
-      <h3>The blackjack game and the typo I kept</h3>
+      <h3>Blackjack</h3>
       <p class="date">Earlier</p>
-      <p>
-        The file is called <code>blacjack.html</code>. One letter is missing and
-        I only noticed after I'd linked everything to it. I left it. Renaming
-        things is how you break things.
-      </p>
-      <p>
-        The part that took the longest wasn't the game, it was deciding what
-        an ace is worth. Sometimes 11, sometimes 1, depending on the rest of
-        your hand. My first version just always counted 11 and then wondered
-        why people went bust so quickly.
-      </p>
+      <p>The hard part was the ace. It's worth 11 or 1, depending on your hand.</p>
     </article>
 
     <article>
-      <h3>Making a Chrome extension</h3>
+      <h3>Save URLs</h3>
       <p class="date">Earlier</p>
-      <p>
-        I didn't know an extension is basically a tiny web page with a
-        <code>manifest.json</code> next to it. "Save URLs" just stores the
-        address of whatever tab I'm on. That's all it does, and I use it.
-      </p>
+      <p>A Chrome extension is a small web page plus a <code>manifest.json</code>.</p>
     </article>
   </section>
 
-  <section id="projects">
+  <section>
     <h2>Projects</h2>
-    <p>Everything here runs in the browser, no install needed.</p>
     <ul>
       <li><a href="Unit%20Converter/conv.html">Unit converter</a></li>
       <li><a href="blackjack/blacjack.html">Blackjack</a></li>
       <li><a href="password/pass.html">Password generator</a></li>
       <li><a href="scoreCounter/score.html">Score counter</a></li>
-      <li><a href="wildvacations/wild.html">Wild vacations</a> (the server isn't finished)</li>
-      <li><a href="https://github.com/theghostofjefferson/ibrahim-/tree/main/chrome-ext">Save URLs</a>, a Chrome extension. You have to load it in Chrome yourself.</li>
+      <li><a href="https://github.com/theghostofjefferson/ibrahim-/tree/main/chrome-ext">Save URLs</a> (Chrome extension)</li>
     </ul>
-  </section>
-
-  <section id="about">
-    <h2>About</h2>
-    <p>
-      I'm Ibrahim. I'm learning to build websites by making small things and
-      breaking them. The code is on
-      <a href="https://github.com/theghostofjefferson/ibrahim-">GitHub</a>.
-    </p>
   </section>
 
 </main>
 
 <footer>
-  <p>Written by hand. Last updated December 2026.</p>
+  <a href="https://github.com/theghostofjefferson/ibrahim-">GitHub</a>
 </footer>
 
 </body>
