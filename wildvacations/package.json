@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "interesting places you can visit for your vacations",
   "main": "server.js",
+  "type": "module",
   "scripts": {
     "start": "node server.js"
   },
