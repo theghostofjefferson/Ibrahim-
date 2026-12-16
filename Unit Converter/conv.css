@@ -1,103 +1,149 @@
-#head{
-    border: 1px solid darkslategray;
-    border-radius: 4px;
-    border-bottom: 1px solid black;
-    background-color:darkslategray;
-    text-align: center;
-    color: blanchedalmond;
-    text-shadow: 2px 2px 2px black;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    padding: 40px 20px;
-    width: 100%;
+* {
     box-sizing: border-box;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-
-}
-#input-el{
-    height: 60px;
-    width: 8ch;
-    padding: 0 15px;
-    margin: 15px;
-    background-color: darkslategray;
-    border: 2px solid blanchedalmond;
-    border-radius: 5px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    font-size: x-large;    
-    color: blanchedalmond;
-    text-align: center;
-}
-#btn-el{
-    margin:12px auto 5px auto;
-    padding:10px 20px;
-    text-align: center;
-    background-color: blanchedalmond;
-    border: 2px solid darkslategray;
-    border-radius: 6px;
-    font-family:Verdana, Geneva, Tahoma, sans-serif;
-    font-size: larger;
-    color: darkslategray;
-    font-weight: bolder;
-    text-shadow: 1px 1px 1px darkslategray;
-}
-#footer{
-    border: 1px solid gainsboro;
-    border-radius: 4px;
-    background-color: gainsboro;
-    padding: 20px;
-    text-align: center;
-}
-#length{
-    background-color:azure;
-    color: darkslategray;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding:20px 35px;
-    margin: 15px 400px;
-    border: 2px solid darkslategray;
-    border-radius: 8px; 
-}
-#volume{
-    background-color:azure;
-    color: darkslategray;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding:20px 35px;
-    margin: 15px 400px;
-    border: 2px solid darkslategray;
-    border-radius: 8px; 
-}
-#mass{
-    background-color:azure;
-    color: darkslategray;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding:20px 35px;
-    margin: 15px 400px;
-    border: 2px solid darkslategray;
-    border-radius: 8px; 
-}
-#length-el{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 
-#mass-el{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-#volume-el{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-/* Removes arrows for Chrome, Safari, Edge, and Opera */
-#input-el::-webkit-outer-spin-button,
-#input-el::-webkit-inner-spin-button {
-    -webkit-appearance: none;
+body {
     margin: 0;
+    padding: 2rem 1rem 3rem;
+    background: #2f4f4f;
+    color: #ffebcd;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+main {
+    max-width: 38rem;
+    margin: 0 auto;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: normal;
+}
+
+h2 {
+    margin: 2.5rem 0 0.5rem;
+    font-size: 1rem;
+    font-weight: normal;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    opacity: 0.7;
+}
+
+.sub {
+    margin: 0.25rem 0 1.5rem;
+    opacity: 0.75;
+}
+
+.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.tabs button {
+    padding: 0.5rem 1rem;
+    background: transparent;
+    color: #ffebcd;
+    border: 2px solid #ffebcd;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.tabs button[aria-selected="true"] {
+    background: #ffebcd;
+    color: #2f4f4f;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    flex: 1 1 8rem;
+}
+
+.field span {
+    font-size: 0.85rem;
+    opacity: 0.75;
+}
+
+input,
+select {
+    width: 100%;
+    height: 3rem;
+    padding: 0 0.75rem;
+    background: #243d3d;
+    color: #ffebcd;
+    border: 2px solid #ffebcd;
+    border-radius: 6px;
+    font: inherit;
+    font-size: 1.1rem;
+}
+
+#swap-el {
+    height: 3rem;
+    width: 3rem;
+    flex: 0 0 auto;
+    background: #ffebcd;
+    color: #2f4f4f;
+    border: 2px solid #ffebcd;
+    border-radius: 6px;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+}
+
+.result {
+    margin: 1.5rem 0 0;
+    padding: 1rem 1.25rem;
+    background: #ffebcd;
+    color: #2f4f4f;
+    border-radius: 6px;
+    font-size: 1.4rem;
+    overflow-wrap: anywhere;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(255, 235, 205, 0.25);
+}
+
+td:last-child {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.back {
+    margin-top: 2.5rem;
+}
+
+.back a {
+    color: #ffebcd;
+}
+
+@media (max-width: 30rem) {
+    #swap-el {
+        width: 100%;
+    }
 }

@@ -1,29 +1,41 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Unit Converter</title>
-        <link rel="stylesheet" href="conv.css">
-    </head>
-    <body>
-        <div id="head">
-            <h2>Metric/Imperial Unit Conversion</h2>
-            <input type="number" id="input-el">
-            <button id="btn-el">Convert</button>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="conv.css">
+</head>
+<body>
+    <main>
+        <h1>Unit Converter</h1>
+        <p class="sub">Metric and imperial, both directions.</p>
+
+        <div class="tabs" id="tabs" role="tablist" aria-label="Category"></div>
+
+        <div class="row">
+            <label class="field">
+                <span>Value</span>
+                <input type="number" id="input-el" value="1" step="any" inputmode="decimal">
+            </label>
+            <label class="field">
+                <span>From</span>
+                <select id="from-el"></select>
+            </label>
+            <button id="swap-el" type="button" title="Swap units" aria-label="Swap units">&#8646;</button>
+            <label class="field">
+                <span>To</span>
+                <select id="to-el"></select>
+            </label>
         </div>
-        <div id="footer">
-            <div id="length">
-                <h3>Length (Meter/Feet)</h3>
-                <p id="length-el"></p>
-            </div>
-            <div id="volume">
-                <h3>Volume (Liters/Gallons)</h3>
-                <p id="volume-el"></p>
-            </div>
-            <div id="mass">
-                <h3>Mass (Kilogram/Pounds)</h3>
-                <p id="mass-el"></p>
-            </div>
-        </div>    
-       <script src="convi.js"></script>
-    </body>
+
+        <p id="result-el" class="result" aria-live="polite"></p>
+
+        <h2>Everything at once</h2>
+        <table id="table-el"></table>
+
+        <p class="back"><a href="../index.html">&larr; Back to the notebook</a></p>
+    </main>
+    <script src="convi.js"></script>
+</body>
 </html>
